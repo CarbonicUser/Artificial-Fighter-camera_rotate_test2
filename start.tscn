@@ -72,7 +72,7 @@ emission_shape = 3
 emission_box_extents = Vector3(1, 1, 1)
 angular_velocity_min = -38.060017
 angular_velocity_max = 52.99998
-gravity = Vector3(0, 0, 0)
+gravity = Vector3(0, 2, 0)
 linear_accel_min = 0.09999776
 linear_accel_max = 0.49999776
 radial_accel_min = 0.09999776
@@ -139,7 +139,7 @@ data = {
 metadata/_editor_floor_ = Vector3(0, -1, 0)
 
 [node name="spiral thing" type="MeshInstance3D" parent="." unique_id=142375749]
-transform = Transform3D(-0.29360893, 4.4769, 0.6006568, 0.6596199, 3.6849844, -0.43592378, -0.6921145, 1.6108257, -0.670337, 0, 1.6989145, -0.8869953)
+transform = Transform3D(-0.08108243, 5.1129875, 0.5213955, 0.4603811, 2.982537, -0.73633844, -0.8841297, 1.0823708, -0.43129537, 0, 1.6989145, -0.8869953)
 mesh = SubResource("ArrayMesh_qn1rc")
 
 [node name="BlueCubes" type="GPUParticles3D" parent="." unique_id=1386428913]
